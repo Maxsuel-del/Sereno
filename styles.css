@@ -1,0 +1,23 @@
+:root{
+  --bg: #F5F7FF;
+  --card: #FFFFFF;
+  --accent: #BFA9FF;
+  --accent-2: #9FE8D7;
+  --text: #1f2937;
+}
+
+[data-theme='dark']{
+  --bg: #0F1724;
+  --card: #0b1220;
+  --text: #e6eef6;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);color:var(--text)}
+.app{max-width:720px;margin:20px auto;padding:16px}
+.header{display:flex;align-items:center;justify-content:space-between}
+.card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-top:12px}
+.button{padding:10px 14px;border-radius:10px;border:none;cursor:pointer;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white}
+.small{font-size:0.9rem}
+.toggle{display:flex;gap:8px;align-items:center}
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6edf3;background:transparent}
